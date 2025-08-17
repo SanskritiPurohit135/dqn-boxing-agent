@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+dqn_atari_env/
+.env
+
+# Models
+*.pth
+checkpoints/
+
+# Data
+*.png
+*.mp4
+
+# IDE
+.vscode/
+.DS_Store
